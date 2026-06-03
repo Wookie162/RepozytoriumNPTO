@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aplikacja konsolowa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c9a6a5e48167187fc2bdf2338e6ca4a1f071a60c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aplikacja konsolowa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aplikacja konsolowa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -21,31 +21,26 @@ public class BusinessCard
         Phone = phone;
     }
 
-    public void ShortBC()
+    public void ShortBusinessCard()
     {
         string info = (!string.IsNullOrEmpty(Position) && !string.IsNullOrEmpty(Company)) 
             ? $" ({Position} at {Company})" 
             : "";
-        Console.WriteLine("[Wersja skrócona]");
+        Console.WriteLine("[Wyświetlanie skróconej wersji wizytówki]");
         Console.WriteLine($"{FirstName} {LastName}{info}\n");
     }
 
-    public void FullBC()
+    public void FullBusinessCard()
     {
-        Console.WriteLine("[Wersja pełna]");
+        Console.WriteLine("[Wyświetlanie pełnej wersji wizytówki]");
         Console.WriteLine("==============================");
         Console.WriteLine($"{FirstName} {LastName}");
         
-        if (!string.IsNullOrEmpty(Position))
+        if (!string.IsNullOrEmpty(Company) || !string.IsNullOrEmpty(Email) || !string.IsNullOrEmpty(Phone) || !string.IsNullOrEmpty(Position))
         {
             Console.WriteLine("------------------------------");
-            Console.WriteLine(Position);
-        }
-
-        if (!string.IsNullOrEmpty(Company) || !string.IsNullOrEmpty(Email) || !string.IsNullOrEmpty(Phone))
-        {
-            Console.WriteLine("------------------------------");
-            if (!string.IsNullOrEmpty(Company)) Console.WriteLine($"Company: {Company}");
+            if (!string.IsNullOrEmpty(Position)) Console.WriteLine($"Stanowisko: {Position}");
+            if (!string.IsNullOrEmpty(Company)) Console.WriteLine($"Firma: {Company}");
             if (!string.IsNullOrEmpty(Email)) Console.WriteLine($"E-mail: {Email}");
             if (!string.IsNullOrEmpty(Phone)) Console.WriteLine($"Tel: {Phone}");
         }
